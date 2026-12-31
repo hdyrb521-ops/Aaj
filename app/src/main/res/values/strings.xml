@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Live Hindi Dubbing AI</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_clips">Clips</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_history">History</string>
+
+    <string name="live_title">Live Dubbing Studio</string>
+    <string name="live_subtitle">Auto-detects any language into natural Hindi</string>
+    <string name="live_start">Start Live Dubbing</string>
+    <string name="live_stop">Stop Session</string>
+    <string name="live_pause">Pause</string>
+    <string name="live_resume">Resume</string>
+    <string name="live_ready_hint">Ready to capture device audio and float Hindi captions</string>
+    <string name="live_drm_warning">Audio appears silent or protected by the active app (DRM/opt-out).</string>
+
+    <string name="perm_overlay">Overlay</string>
+    <string name="perm_audio">Audio</string>
+    <string name="perm_alerts">Alerts</string>
+    <string name="perm_dialog_overlay_title">Allow Floating Overlay</string>
+    <string name="perm_dialog_overlay_body">To show the draggable dubbing pill and live Hindi captions over videos and other apps, enable "Display over other apps" in Android settings.</string>
+    <string name="perm_dialog_open_settings">Open Settings</string>
+    <string name="perm_dialog_cancel">Not Now</string>
+
+    <string name="notif_channel_name">Live Hindi Dubbing</string>
+    <string name="notif_channel_desc">Active audio capture and Hindi dubbing controls</string>
+    <string name="notif_title">Live Hindi Dubbing AI</string>
+    <string name="notif_listening">Listening for speech to dub in Hindi…</string>
+    <string name="notif_paused">Live dubbing paused</string>
+    <string name="notif_translating">Translating audio to Hindi…</string>
+    <string name="notif_speaking">Speaking Hindi dub…</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <string name="clips_title">Clip Translator</string>
+    <string name="clips_subtitle">Translate saved audio or video files into Hindi</string>
+    <string name="clips_pick_video">Pick Video</string>
+    <string name="clips_pick_audio">Pick Audio</string>
+    <string name="clips_size_hint">Keep clips under 18 MB for instant Gemini analysis</string>
+    <string name="clips_play_dub">Play Hindi Dub</string>
+    <string name="clips_stop_dub">Stop Playback</string>
+    <string name="clips_save_history">Saved to History</string>
+
+    <string name="voice_title">Voice Studio</string>
+    <string name="voice_subtitle">Fine-tune Hindi dubbing voice and overlay style</string>
+    <string name="voice_preview">Preview Hindi Voice</string>
+    <string name="voice_preview_sample">नमस्ते! लाइव हिंदी डबिंग स्टूडियो अब तैयार है। अब आप किसी भी भाषा के वीडियो हिंदी में सुन और पढ़ सकते हैं।</string>
+    <string name="voice_tts_settings">Voice Settings</string>
+
+    <string name="history_title">Transcript History</string>
+    <string name="history_subtitle">Searchable local sessions &amp; clip scripts</string>
+    <string name="history_search_hint">Search Hindi or original text…</string>
+    <string name="history_empty_title">No transcripts yet</string>
+    <string name="history_empty_body">Start a live dubbing session or translate a clip to build your local Hindi script library.</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+</resources>

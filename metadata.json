@@ -1,0 +1,6 @@
+{
+  "name": "Live Hindi Dubbing AI",
+  "description": "Auto-detects spoken audio in any language and delivers live Hindi voice dubbing with floating captions, clip translation, and transcript history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
